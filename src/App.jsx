@@ -1,10 +1,16 @@
 import { Button } from '@/components/ui/button';
+import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
+import Signup from './pages/Auth/Signup';
+import Login from './pages/Auth/Login';
 
 function App() {
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center">
-      <Button className="cursor-pointer py-6 px-6 text-lg">Press me</Button>
-    </div>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Signup />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
+    </Router>
   );
 }
 
