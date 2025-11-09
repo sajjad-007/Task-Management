@@ -1,27 +1,40 @@
 import React from 'react';
-
+import { Button } from '@/components/ui/button';
+import {
+  Card,
+  CardAction,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { CloudUpload } from 'lucide-react';
 const Signup = () => {
   return (
     <div>
       <form onClick={e => e.preventDefault()}>
-        <Card>
+        <Card className="w-full max-w-md mx-auto mt-10 shadow-lg">
           <CardHeader>
             <div className="flex items-center justify-center">
               <Label htmlFor="image">
                 <Avatar className="h-14 w-14">
-                  {imgPreview ? (
+                  {/* {imgPreview ? (
                     <AvatarImage
                       src={imgPreview}
                       alt="Preview"
                       className="h-full w-full object-cover cursor-pointer"
                     />
                   ) : (
+                  )} */}
                     <>
                       <AvatarFallback className="cursor-pointer h-full w-full">
                         <CloudUpload />
                       </AvatarFallback>
                     </>
-                  )}
                 </Avatar>
               </Label>
               <Input
